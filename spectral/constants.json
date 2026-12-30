@@ -1,0 +1,22 @@
+{
+  "constants": {
+    "averages": 8,
+    "denominator": 250,
+    "first": 418195493,
+    "marks5": 48000,
+    "marks6": 86400,
+    "masks0": 242,
+    "masks1": 221,
+    "minimizer": 144,
+    "odd_missing": 1822,
+    "prime": 53,
+    "projections": 5618,
+    "safety": 902707,
+    "scale": 416000000,
+    "second_needed": 14,
+    "separation_den": 7890481,
+    "separation_num": 879843,
+    "shift": 4773426
+  },
+  "script_sha256": "b83d646d123eb99be6dae039a6a0fb02a684791d16659217ad72061120b089be"
+}
